@@ -79,11 +79,10 @@ nav .btn{min-height:44px;padding:6px 18px;color:#fff}
 .clients{padding-block:clamp(24px,3vw,44px);border-top:1px solid var(--line)}
 .clients h2{font-size:20px;color:var(--mute);font-weight:500;margin-bottom:18px}
 .marq{overflow:hidden;direction:ltr;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.marq .track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marq .track{display:flex;width:max-content;animation:mq 52s linear infinite}
 .marq:hover .track{animation-play-state:paused}
-.marq .lg{flex:none;display:grid;place-items:center;width:150px;height:100px;margin-inline-end:16px;border-radius:18px;border:1px solid var(--line);padding:14px}
-.marq .wm{font-family:"Agnadeen",sans-serif;font-weight:700;font-size:30px;color:#0A1A55}
-.marq img{max-height:72px;max-width:100%;object-fit:contain}
+.marq .lg{flex:none;display:grid;place-items:center;height:100px;margin-inline-end:60px}
+.marq img{width:auto;max-width:none}
 
 @keyframes mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.marq{overflow-x:auto}.marq .track{animation:none}}
@@ -483,8 +482,8 @@ const real=[
 document.getElementById('real').innerHTML=real.map(r=>`<figure><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="frame"><img src="img/${r[0]}" alt="${r[1]}" loading="lazy"></div><figcaption><h3>${r[1]}</h3><span>${r[2]}</span><br><span class="tag">${r[3]}</span></figcaption></figure>`).join('');
 
 (function(){var r=document.getElementById('real'),d=document.getElementById('rdots'),f=r.children;d.innerHTML=Array.prototype.map.call(f,function(){return'<i></i>'}).join('');function u(){var c=r.getBoundingClientRect(),m=c.left+c.width/2,b=0,bd=1e9;Array.prototype.forEach.call(f,function(x,i){var q=x.getBoundingClientRect(),dd=Math.abs(q.left+q.width/2-m);if(dd<bd){bd=dd;b=i}});Array.prototype.forEach.call(d.children,function(e,i){e.className=i==b?'on':''})}r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u()})();
-const logos=[['logo-riyadh.png','جريدة الرياض','#fff'],['logo-salam.png','السلام','#fff'],['logo-belle.png','Belle للمجوهرات','#fff'],['logo-bks4.png','كنوز اليمامة','#3c5e79'],['logo-aika-mark.png','أيكة','#162d25']];
-const lg=logos.map(l=>l[0]?`<div class="lg${''}" style="background:${l[2]}"><img src="img/${l[0]}" alt="شعار ${l[1]}"></div>`:`<div class="lg wm" style="background:${l[2]}">${l[1]}</div>`).join('');
+const logos=[['riyadh.png','جريدة الرياض',52],['salam.png','السلام',66],['belle.png','Belle للمجوهرات',74],['bks4.png','كنوز اليمامة',68],['aika.png','أيكة',60],['tiniyat.svg','طينيات',84]];
+const lg=logos.map(l=>`<div class="lg"><img src="img/clients/${l[0]}" alt="شعار ${l[1]}" style="height:${l[2]}px"></div>`).join('');
 document.getElementById('logos').innerHTML=lg+lg+lg+lg+lg+lg;
 
 const steps=[
