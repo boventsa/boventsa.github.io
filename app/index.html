@@ -492,7 +492,7 @@ function build(forPdf){
  R(M,256,W-2*M,124,SOFT,18);
  [['رقم الفاتورة',S.no,1],['تاريخ الإصدار',day(S.date)],['تاريخ الاستحقاق',day(S.due)],['المبلغ المستحق',sar(c.left)]].forEach(([a,b,l],i)=>{const x=W-M-28-i*265;T(a,x,304,20,{c:MUTE});T(b||'',x,348,25,{b:1,ltr:l,c:i==3?BLUE:INK})});
  T('من',W-M,436,20,{c:MUTE});T('Bovent · بوڤنت',W-M,474,27,{b:1});
- T('وثيقة العمل الحر: \u2066FL-659730623\u2069',W-M,512,22,{c:MUTE});T('+966 55 572 4926',W-M,548,22,{ltr:1,c:MUTE});
+ T('وثيقة العمل الحر: \u2066034097391\u2069 · أحمد الحمدان',W-M,512,22,{c:MUTE});T('+966 55 572 4926',W-M,548,22,{ltr:1,c:MUTE});
  T('إلى',560,436,20,{c:MUTE});let cy=474;
  for(const l of wrap(S.client||(forPdf?'':'اسم العميل'),F(27,1),470)){T(l,560,cy,27,{b:1,c:S.client?INK:'#8aa3c2'});cy+=38}
  if(S.addr)for(const l of wrap(S.addr,F(22),470)){T(l,560,cy,22,{c:MUTE});cy+=36}
