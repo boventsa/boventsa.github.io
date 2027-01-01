@@ -331,6 +331,11 @@ h1{font-weight:800}h2{font-weight:800}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#fff;border-radius:999px;padding:6px}
 .modes button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:0;border-radius:999px;background:none;color:#0A1233;font:700 17px Agnadeen,sans-serif;cursor:pointer}
 .modes button[aria-pressed=true]{background:#0A4DFF;color:#fff}
+.modes.top{gap:4px;padding:4px;background:var(--bg);border:1px solid var(--line)}
+.modes.top button{min-height:44px;padding:0 14px;gap:6px;font-size:15px;color:var(--ink)}
+.modes.top button[aria-pressed=true]{color:#fff}
+.modes.top svg{width:17px;height:17px}
+@media(max-width:380px){nav .in{gap:10px}.modes.top button{padding:0 10px}.modes.top svg{display:none}}
 .modes svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:820px){
  #svc{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 8px;scroll-padding-inline:max(5vw,16px)}
@@ -363,7 +368,7 @@ h1{font-weight:800}h2{font-weight:800}
   <a href="#services">الخدمات</a>
   <a href="#works">الأعمال</a>
   <a href="#how">طريقة العمل</a>
-  <a class="btn" href="#contact">تواصل معنا</a>
+  <div class="modes top" role="group" aria-label="المظهر"><button type="button" data-mode="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></svg>نهاري</button><button type="button" data-mode="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8 8 0 019.500 4 8 8 0 1020 14.500z"/></svg>ليلي</button></div>
 </div></nav>
 
 <header class="band hero"><div class="in">
@@ -471,7 +476,7 @@ h1{font-weight:800}h2{font-weight:800}
 
 <section class="band" id="works"><div class="in">
   <h2>أعمالنا</h2>
-  <p class="sub" id="worksub">نماذج من أعمالنا، صُمّم كل منها ليناسب هوية صاحبه.</p>
+  <p class="sub" id="worksub">نماذج من أعمالنا، ولكل منها طابعه الخاص.</p>
   <div class="real" id="real"></div><div class="swipe" data-for="real"></div>
 </div></section>
 
