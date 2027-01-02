@@ -216,6 +216,48 @@ dialog input,dialog select,dialog textarea{border-radius:12px}
 
 button.burger.burger{display:none;width:24px;height:24px;padding:0;border:0;border-radius:0;box-shadow:none;background:none;color:inherit;cursor:pointer;position:relative;flex:none}.burger::after{content:"";position:absolute;inset:-10px}.burger svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;display:block}
 @media(max-width:700px){button.burger.burger{display:block}#nav{display:none!important}body.menu-open #nav{display:flex!important;flex-direction:column;align-items:stretch;overflow:visible}body.menu-open #nav button{text-align:right;min-height:44px;flex:none}}
+/* ---------- الرئيسية بأسلوب النموذج المعتمد ---------- */
+body{--tint:#E6EEFF}body[data-mode=dark]{--tint:#1c2f6e}
+.shell,.shell.open{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.shell.wide,.shell.open.wide{grid-template-columns:minmax(0,1fr)}
+@media(max-width:980px){.shell,.shell.open{grid-template-columns:minmax(0,1fr)}}
+main>header .search label{min-height:52px;border-radius:16px;box-shadow:var(--sh)}
+#page-home{gap:14px}#page-home .grid{gap:14px;flex:none}
+.hello{border-radius:18px;background:#0A4DFF;min-height:200px;padding:20px 22px;padding-inline-end:170px;flex-direction:column;align-items:flex-start;justify-content:flex-end;box-shadow:var(--sh)}
+.hello::after{display:none}.hello .date{color:#fff;opacity:.85}.hello .chips:not(:has(span:not([hidden]))){display:none}.chips span{background:#fff;color:#14161C}
+.hello .eyes{position:absolute;width:120px;height:120px;left:40px;top:calc(50% - 60px)}
+#page-home .card{min-height:0;gap:12px}
+#page-home .tag{background:var(--tint);color:var(--hi);border-radius:9px}
+#page-home .stats6{gap:14px}#page-home .tile{position:relative;overflow:hidden}
+#page-home .tile::after{content:"";position:absolute;inset-inline-end:14px;top:14px;width:10px;height:26px;border-radius:5px;background:#0A4DFF}
+#page-home .tile:nth-child(2)::after{background:#7C5CD6}#page-home .tile:nth-child(3)::after{background:#1DAA61}#page-home .tile:nth-child(4)::after{background:#FF8A1F}#page-home .tile:nth-child(5)::after{background:#E54D6B}#page-home .tile:nth-child(6)::after{background:#12A594}
+.ringrow{display:flex;justify-content:space-between;align-items:center;flex:1}
+.ring{width:72px;height:72px;transform:rotate(-90deg)}.ring circle{fill:none;stroke-width:9}.ring .b{stroke:var(--line)}.ring .f{stroke:#1DAA61;stroke-linecap:round;stroke-dasharray:188.5;stroke-dashoffset:188.5;transition:stroke-dashoffset 1s cubic-bezier(.22,1,.36,1)}
+.swap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:8px}
+.swap>div>span{display:block;font-size:13px;color:var(--mute)}.swap>div>b{display:block;font-size:20px;overflow-wrap:anywhere}
+.swap .amt{background:var(--tint);border-radius:14px;padding:6px 14px}.swap .num{font-size:28px;white-space:nowrap}.swap svg{width:48px;height:12px;fill:none;stroke:var(--hi);stroke-width:2;stroke-linecap:round}
+.swap.zero svg{visibility:hidden}.swho{text-align:center;color:var(--hi);font-weight:700}
+#projects{gap:0;margin:0}
+.ph,.proj{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px;align-items:center;text-align:start}
+.ph{color:var(--mute);font-size:13px;padding-bottom:8px}
+.proj{flex-direction:row;border-top:1px solid var(--line);padding:10px 0;font-size:14px;width:100%}
+.proj b,.proj small{display:block}.proj small{color:var(--mute);font-size:12px}
+.proj .meter{display:block;height:6px;margin-top:4px}.proj .meter i{display:block}
+#deferred{gap:0;margin:0}#deferred .kv{padding:10px 0}#srows b{white-space:nowrap}#side .task .tb{text-align:start}
+#bars{height:150px;gap:8px}#bars i{width:100%;border-radius:8px;background:var(--tint);opacity:1}#bars button:hover i,#bars button:focus-visible i,#bars button.cur i{background:#0A4DFF}
+#side{border-radius:18px;box-shadow:var(--sh)}
+#side .tabs{background:var(--line);border-radius:12px;padding:4px}#side .tabs button{border-radius:9px;min-height:36px;font-weight:400}#side .tabs [aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+#side .find{border:0;background:var(--soft);border-radius:12px}
+#side .stats div{border:0;background:var(--soft);border-radius:14px}
+#side .month button{width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--hi)}
+#side .days{gap:4px 2px}#side .days button{border:0;border-radius:10px;aspect-ratio:auto;height:38px;max-width:none;background:none;font-weight:400;color:var(--ink);outline:0}
+#side .days button:hover{background:var(--soft)}#side .days button:focus-visible{outline:2px solid var(--hi)}
+#side .days .past{color:var(--mute)}#side .days .past::after{display:none}
+#side .days .has::after{content:"";display:block;position:absolute;bottom:4px;left:calc(50% - 2.5px);width:5px;height:5px;border-radius:5px;background:#FF8A1F}
+#side .days .late::after{background:#E5484D}
+#side .days .today{background:#0A4DFF;color:#fff;box-shadow:0 6px 14px rgba(10,77,255,.35)}#side .days .today::after{background:#fff}
+#side .legend i{border:0;width:8px;height:8px;border-radius:8px}#side .legend .now{background:#0A4DFF}#side .legend .has{background:#FF8A1F}#side .legend .late{background:#E5484D}
+#side .task{background:var(--soft);border:0;border-radius:14px}#side .task button[data-i]{width:34px;height:34px;border-radius:10px;background:var(--card)}#side .task.done button[data-i]{background:#1DAA61;color:#fff}
+@media(max-width:560px){.hello{min-height:180px;padding-inline-end:22px;padding-top:110px}.hello .eyes{width:72px;height:72px;left:18px;top:18px}.ph,.proj{grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));font-size:13px}#bars{gap:3px}}
 </style></head><body data-mode="dark">
 <svg hidden><defs>
 <symbol id="s-home" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
@@ -250,17 +292,18 @@ button.burger.burger{display:none;width:24px;height:24px;padding:0;border:0;bord
  <section class="hello">
   <div><h1 id="greet"></h1><p class="date" id="date"></p></div>
   <div class="chips"><span id="paychip"><i></i>دفعة تنتظر تأكيدك</span><span id="latechip"></span></div>
+  <svg class="eyes" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="60" fill="#fff"/><g fill="#0A4DFF"><ellipse cx="40" cy="55" rx="14" ry="18"/><ellipse cx="81" cy="55" rx="14" ry="18"/></g><g fill="#fff"><circle cx="35" cy="48" r="7"/><circle cx="76" cy="48" r="7"/></g></svg>
  </section>
  <div class="phead"><div><h1>نظرة عامة</h1><p class="mute" id="ysub"></p></div><select id="year" aria-label="السنة"></select></div>
  <section class="stats6" id="htiles"></section>
  <section class="grid">
   <article class="card"><header><h2>التحصيل</h2><span class="tag">كل الفواتير</span></header>
    <p class="num"><span id="got"></span><small>ريال محصّل</small></p>
-   <div class="meter" id="gm" role="img"><i></i></div>
+   <div class="ringrow"><span class="pill ok" id="gpct"></span><svg class="ring" id="gm" role="img" viewBox="0 0 70 70"><circle class="b" cx="35" cy="35" r="30"/><circle class="f" cx="35" cy="35" r="30"/></svg></div>
    <div class="rows"><div class="kv"><span>قيمة الفواتير</span><b id="billed"></b></div><div class="kv"><span>المتبقي على العملاء</span><b id="rest"></b></div></div>
   </article>
   <article class="card"><header><h2>التسوية بين الشريكين</h2><span class="tag">حتى اليوم</span></header>
-   <div><p class="num"><span id="sbal"></span><small>ريال</small></p><p style="color:var(--hi);font-weight:700" id="swho"></p></div>
+   <div class="swap" id="swap"><div><span>من</span><b id="sfrom"></b></div><div class="amt"><p class="num"><span id="sbal"></span><small>ريال</small></p><svg viewBox="0 0 48 12" aria-hidden="true"><path d="M46 6H2M8 1L2 6l6 5"/></svg></div><div><span>إلى</span><b id="sto"></b></div></div><p class="swho" id="swho"></p>
    <div class="rows" id="srows"></div>
   </article>
   <article class="card"><header><h2>المشاريع الجارية</h2><span class="tag" id="pn"></span></header>
@@ -329,7 +372,7 @@ button.burger.burger{display:none;width:24px;height:24px;padding:0;border:0;bord
  <section id="cal">
   <div class="month"><button id="prev" aria-label="الشهر السابق">‹</button><h2 id="mname"></h2><button id="next" aria-label="الشهر التالي">›</button></div>
   <div class="days" id="days"></div>
-  <div class="legend"><span><i class="has"></i>فيه مهمة</span><span><i></i>فارغ</span><span><i class="past"></i>سابق</span><span><i class="late"></i>مهمة لم تُنجز</span></div>
+  <div class="legend"><span><i class="now"></i>اليوم</span><span><i class="has"></i>فيه مهمة</span><span><i class="late"></i>مهمة لم تُنجز</span></div>
  </section>
  <section id="list" hidden><div id="dayf"></div><div id="tasks"></div></section>
 </aside>
@@ -512,10 +555,10 @@ let pview='on';
 const status=pr=>pr.lost?['ملغى','wait']:!approved(pr)&&pr.services.length?['بانتظار العميل','wait']:pct(pr)===100?['مكتمل','ok']:['قيد التنفيذ',''];
 function drawProjects(){
  const all=total(projects.map(bill)),g=total(projects.map(got)),r=all?Math.round(g/(all-total(projects.map(waivedAll))||1)*100):0,on=projects.filter(x=>!x.lost&&pct(x)<100),gone=projects.filter(x=>x.lost);
- $('got').textContent=sum(g);$('billed').textContent=sum(all)+' ريال';$('rest').textContent=sum(cent(all-g-total(projects.map(waivedAll))))+' ريال';$('gm').firstChild.style.width=r+'%';$('gm').setAttribute('aria-label',`حُصّل ${r}% من ${sum(all)} ريال`);
+ $('got').textContent=sum(g);$('billed').textContent=sum(all)+' ريال';$('rest').textContent=sum(cent(all-g-total(projects.map(waivedAll))))+' ريال';$('gm').lastElementChild.style.strokeDashoffset=188.5*(1-Math.min(r,100)/100);$('gpct').textContent=r+'% من الفواتير';$('gm').setAttribute('aria-label',`حُصّل ${r}% من ${sum(all)} ريال`);
  $('paychip').hidden=!projects.some(x=>x.pays.some(y=>!y.ok&&y.to===me))&&!transfers.some(t=>!t.ok&&t.to===me);
  $('pn').textContent='الجارية: '+on.length;
- $('projects').innerHTML=on.slice(0,4).map(x=>`<button class="proj" data-pj="${projects.indexOf(x)}"><span class="kv"><b>${esc(x.client.ar)} · ${esc(x.name)}</b><span>${pct(x)}%</span></span><span class="meter" style="display:block;height:10px"><i style="width:${pct(x)}%"></i></span></button>`).join('');
+ $('projects').innerHTML=on.length?'<div class="ph" aria-hidden="true"><span>المشروع</span><span>التسليم</span><span>القيمة</span><span>الإنجاز</span></div>'+on.slice(0,4).map(x=>`<button class="proj" data-pj="${projects.indexOf(x)}"><span><b>${esc(x.name)}</b><small>${esc(x.client.ar)}</small></span><span>${x.due?long.format(new Date(x.due+'T12:00')):'—'}</span><span><bdi dir="ltr">${sum(total(x.services.map(net)))}</bdi></span><span>${pct(x)}%<i class="meter"><i style="width:${pct(x)}%"></i></i></span></button>`).join(''):'<p class="mute">لا توجد مشاريع جارية.</p>';
  $('pf').innerHTML=[['on','المشاريع',projects.length-gone.length],['lost','الملغاة',gone.length]].map(([k,n,c])=>`<button data-f="${k}" aria-pressed="${pview===k}">${n} ${c}</button>`).join('');
  $('pwhy').textContent=pview==='lost'&&gone.length?'أسباب الإلغاء: '+REASONS.map(r=>[r,gone.filter(x=>x.lost.reason===r).length]).filter(x=>x[1]).map(x=>x.join(' ')).join(' · '):'';
  $('plist').innerHTML=projects.map((x,i)=>!!x.lost!==(pview==='lost')?'':`<article class="client" data-pj="${i}"><div class="top">${cface(x.client)}<div><button class="title" data-pj="${i}"><h2>${esc(x.name)}</h2></button><small>${esc(x.client.ar)} · التسليم ${nice(x.due)}</small></div></div>
@@ -832,7 +875,7 @@ function drawExpenses(){
  $('ef').innerHTML=[['all','الكل'],['due','مستحق'],['part','مدفوع جزئيًا'],['done','مكتمل']].map(([k,n])=>`<button data-f="${k}" aria-pressed="${efilter===k}">${n} ${k==='all'?expenses.length:expenses.filter(x=>eState(x)===k).length}</button>`).join('');
  $('elist').innerHTML=sorted.filter(x=>efilter==='all'||eState(x)===efilter).map(x=>{const i=expenses.indexOf(x),[n,c]=ESTATES[eState(x)];return `<div class="row exp" data-a="show" data-i="${i}"><div><button class="link" data-a="show" data-i="${i}"><b>${esc(x.item)}</b></button><small>${esc(x.cat)}${x.project?' · '+esc(x.project.name):''} · ${x.defer?'يستحق ':''}${nice(x.date)}${x.repeat?' · يتكرر شهريًا':''}</small><small>${esc(eNote(x))}</small></div><span class="pill ${c}">${n}</span><span class="amt">${sum(x.amt)} ريال</span></div>`}).join('')||'<p class="mute">لا توجد مصاريف هنا.</p>';
  const rows=ledger(),bal=total(rows.map(x=>x.v))/100;
- const side=me===users[1]?-1:1,other=users[side>0?1:0];$('sbal').textContent=Math.abs(bal).toLocaleString('en-US',{maximumFractionDigits:2});$('swho').textContent=!bal?'لا مبالغ بينكما':bal*side>0?'لك عند '+other.name:'عليك لـ'+other.name;
+ const side=me===users[1]?-1:1,other=users[side>0?1:0];$('sbal').textContent=Math.abs(bal).toLocaleString('en-US',{maximumFractionDigits:2});$('swap').classList.toggle('zero',!bal);$('sfrom').textContent=!bal?'—':bal*side>0?other.name:me.name;$('sto').textContent=!bal?'—':bal*side>0?me.name:other.name;$('swho').textContent=!bal?'لا مبالغ بينكما':bal*side>0?'لك عند '+other.name:'عليك لـ'+other.name;
  $('srows').innerHTML=rows.slice().sort((a,b)=>Math.abs(b.v)-Math.abs(a.v)).slice(0,3).map(x=>`<div class="kv"><span>${esc(x.title)}</span><b><bdi dir="ltr">${x.v*side>0?'+':'−'} ${(Math.abs(x.v)/100).toFixed(2)}</bdi></b></div>`).join('')+(rows.length>3?`<div class="kv"><span>وبنود أخرى: ${rows.length-3}</span></div>`:'')}
 const FEE='رسوم تحويل',feeFor=x=>expenses.find(e=>e.feeOf===x);
 const allCats=p=>[...new Set([...(p?pcats:cats),...expenses.filter(x=>!x.project===!p).map(x=>x.cat)])];
@@ -855,7 +898,7 @@ $('adde').onclick=()=>expenseForm();
 $('elist').onclick=e=>{const b=e.target.closest('[data-a]');if(b)showExpense(expenses[b.dataset.i])};
 /* الملخص المالي */
 const money=v=>v.toLocaleString('en-US',{maximumFractionDigits:2});
-const bars=(id,data)=>{const top=Math.max(1,...data.map(x=>x[1]));$(id).innerHTML=data.map(([m,v,no])=>{const h=Math.round(Math.max(0,v)/top*80);return `<button style="--h:${h}px" aria-label="${m}: ${money(v)} ريال"><b><bdi dir="ltr">${money(v)}</bdi> ريال</b><i style="height:${h}px"></i><em>${m}</em><u>${no}</u></button>`}).join('')};
+const bars=(id,data)=>{const top=Math.max(1,...data.map(x=>x[1]));$(id).innerHTML=data.map(([m,v,no])=>{const h=Math.round(Math.max(0,v)/top*(id==='bars'?110:80));return `<button class="${+no===now.getMonth()+1?'cur':''}" style="--h:${h}px" aria-label="${m}: ${money(v)} ريال"><b><bdi dir="ltr">${money(v)}</bdi> ريال</b><i style="height:${h}px"></i><em>${m}</em><u>${no}</u></button>`}).join('')};
 const ratio=pr=>{const v=total(pr.services.map(net))-waivedAll(pr);return v?(v-pr.cost-basic(pr))/v:0};
 function drawSummary(){
  const confirmed=pr=>pr.pays.filter(x=>x.ok),earned=f=>total(projects.map(pr=>total(confirmed(pr).filter(f).map(x=>x.amt))*ratio(pr)));
